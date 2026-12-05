@@ -1,0 +1,21 @@
+# Maven build files
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Local database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local secrets
+.env
+.env.*
